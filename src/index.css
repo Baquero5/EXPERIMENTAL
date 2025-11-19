@@ -1,0 +1,35 @@
+/* src/index.css */
+/* Reseteo básico (el que ya teníamos) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variables de color de la app, basadas en los mockups */
+:root {
+  --primary-blue: #3A62FF; /* El azul principal de los botones y el header */
+  --light-grey-bg: #F4F6F9; /* El fondo de la app */
+  --white: #FFFFFF;
+  --text-primary: #333333;
+  --text-secondary: #777777;
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --border-radius-main: 12px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--light-grey-bg); /* Usamos nuestra variable */
+  color: var(--text-primary);
+}
+
+/* Contenedor principal para todas las pantallas */
+.screen-container {
+  max-width: 420px; /* Simulamos un teléfono */
+  margin: 0 auto; /* Centramos en la pantalla */
+  background-color: var(--white);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

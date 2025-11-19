@@ -1,0 +1,13 @@
+/* src/views/MainDisplay.module.css */
+.mainContent {
+  flex: 1; /* Ocupa el espacio restante */
+  overflow-y: auto; /* Permite scroll si hay muchas tarjetas */
+  padding: 1.5rem;
+  background-color: var(--light-grey-bg);
+}
+
+.welcomeMessage {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}

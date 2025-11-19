@@ -1,0 +1,49 @@
+/* src/components/ActivityCard.module.css */
+.card {
+  background-color: var(--white);
+  border-radius: var(--border-radius-main);
+  box-shadow: var(--card-shadow);
+  margin-bottom: 1.5rem;
+  overflow: hidden; /* Para que la imagen no se salga */
+}
+
+.imagePlaceholder {
+  height: 150px;
+  background-color: #eee;
+  display: grid;
+  place-items: center;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.content {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.button {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.85;
+}

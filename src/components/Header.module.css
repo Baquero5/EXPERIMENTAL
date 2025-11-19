@@ -1,0 +1,20 @@
+/* src/components/Header.module.css */
+.header {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 1.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.userIcon {
+  /* Placeholder para el ícono de usuario */
+  font-size: 0.9rem;
+  font-weight: 500;
+}

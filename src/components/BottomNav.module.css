@@ -1,0 +1,40 @@
+/* src/components/BottomNav.module.css */
+.nav {
+  background-color: var(--white);
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  justify-content: space-around; /* Distribuye los íconos */
+  align-items: center;
+  /* Sombra sutil en la parte superior */
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.04); 
+}
+
+.navLink {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column; /* Para poner ícono sobre texto (en el futuro) */
+  align-items: center;
+  gap: 4px;
+}
+
+/* Simula el ícono activo (azul) */
+.navLink:first-child {
+  color: var(--primary-blue);
+}
+
+/* src/components/BottomNav.module.css */
+/* ... (todos tus estilos anteriores) ... */
+
+.navLink {
+  color: var(--text-secondary);
+  /* ... (tus otros estilos de navLink) ... */
+}
+
+/* Este nuevo estilo se aplicará cuando NavLink esté activo */
+.active {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
